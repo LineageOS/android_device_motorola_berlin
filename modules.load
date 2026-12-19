@@ -50,7 +50,6 @@ tda18250.ko
 slimbus.ko
 hdmi_dlkm.ko
 wsa_macro_dlkm.ko
-hid-aksys.ko
 tuner-types.ko
 native_dlkm.ko
 swr_dlkm.ko
